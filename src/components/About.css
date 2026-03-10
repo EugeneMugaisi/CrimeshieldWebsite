@@ -1,0 +1,140 @@
+.about {
+  background-color: var(--bg-color);
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 20px 20px 0 var(--primary-gold);
+}
+
+.about-experience {
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  background: var(--gold-gradient);
+  padding: 30px;
+  border-radius: 4px;
+  color: #0a0a0a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 30px var(--shadow-color);
+}
+
+.exp-years {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.exp-text {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.about-description {
+  color: var(--text-dim);
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+@media (max-width: 992px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  
+  .about-image {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-experience {
+    padding: 20px;
+    bottom: -15px;
+    right: -15px;
+  }
+}
+
+/* About Page Specific Styles */
+.gold-text-intro {
+  color: var(--primary-gold) !important;
+  font-weight: 500;
+  font-size: 1.15rem !important;
+  opacity: 0.9;
+}
+
+.mini-services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 1.5rem 0 2rem;
+}
+
+.mini-service-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.05rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.btn-outline-small {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid var(--primary-gold);
+  color: var(--primary-gold);
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.btn-outline-small:hover {
+  background: var(--primary-gold);
+  color: #0a0a0a;
+}
+
+.about-page-version .about-container {
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .mini-services-grid {
+    grid-template-columns: 1fr;
+  }
+}

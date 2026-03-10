@@ -1,0 +1,126 @@
+.navbar {
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  transition: var(--transition);
+}
+
+.navbar-scrolled {
+  background-color: var(--nav-bg);
+  padding: 15px 0;
+  box-shadow: 0 4px 20px var(--shadow-color);
+}
+
+.navbar-scrolled .logo-text,
+.navbar-scrolled .nav-link,
+.navbar-scrolled .theme-toggle {
+  color: var(--text-color);
+}
+
+.navbar-default {
+  background-color: transparent;
+  padding: 25px 0;
+}
+
+/* Force white text on transparent navbar regardless of theme */
+.navbar-default .logo-text,
+.navbar-default .nav-link,
+.navbar-default .theme-toggle {
+  color: #ffffff;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-text {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.nav-link:hover {
+  color: var(--primary-gold) !important;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 50%;
+  transition: var(--transition);
+}
+
+.theme-toggle:hover {
+  background-color: var(--border-color);
+  color: var(--primary-gold) !important;
+}
+
+.mobile-actions {
+  display: none;
+  align-items: center;
+  gap: 15px;
+}
+
+.mobile-toggle {
+  color: inherit; /* Takes color from parent (.navbar-default or .navbar-scrolled) */
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-color);
+  border-top: 1px solid var(--border-color);
+  padding: 20px;
+  flex-direction: column;
+  gap: 15px;
+  animation: slideDown 0.3s ease-out;
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.mobile-menu .nav-link {
+  color: var(--text-color); /* Mobile menu is always solid background */
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  
+  .mobile-actions {
+    display: flex;
+  }
+}

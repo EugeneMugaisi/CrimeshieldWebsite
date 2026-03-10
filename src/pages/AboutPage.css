@@ -1,0 +1,128 @@
+.about-hero {
+  height: 40vh;
+  min-height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.about-page-title {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 10;
+  color: #ffffff;
+}
+
+.about-page-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.value-card {
+  background: var(--bg-secondary);
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 8px;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px var(--shadow-color);
+}
+
+.value-icon {
+  color: var(--primary-gold);
+  margin-bottom: 15px;
+}
+
+.value-title {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: var(--text-color);
+}
+
+.value-description {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.mission-vision {
+  background: var(--bg-secondary);
+  padding: 60px 0;
+}
+
+.m-v-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 800px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.m-v-card {
+  background: var(--bg-color);
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 8px;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.m-v-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px var(--shadow-color);
+}
+
+.m-v-card .section-title {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.m-v-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .about-page-title {
+    font-size: 2.5rem;
+  }
+  
+  .m-v-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .m-v-card {
+    padding: 30px 20px;
+  }
+}

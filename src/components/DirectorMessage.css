@@ -1,0 +1,62 @@
+.director-section {
+  background-color: var(--bg-secondary);
+  padding: 40px 0;
+}
+
+.director-container {
+  display: grid;
+  grid-template-columns: 0.4fr 1.6fr;
+  gap: 40px;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.director-image-wrapper {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+.director-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%; /* Adjusted to focus higher up on the face */
+  border-radius: 50%;
+  border: 3px solid var(--primary-gold);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.director-image-bg {
+  display: none;
+}
+
+.quote-badge {
+  display: none;
+}
+
+.director-quote p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--text-dim);
+  margin-bottom: 1rem;
+}
+
+.director-name {
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+
+.director-title {
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .director-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+  }
+}
